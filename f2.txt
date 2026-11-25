@@ -1,0 +1,6 @@
+Python is dynamic programming language
+Java is object oriented programming language
+Machine Learning is subset of AI
+Fast Api is a python rest framework
+Learning Django
+Deep Learning is subset of AI

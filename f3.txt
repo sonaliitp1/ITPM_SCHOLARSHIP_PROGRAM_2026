@@ -1,0 +1,2 @@
+MSE is Metrix evaluation techiniques for regression model 
+Confusion Matrix is metrix evaluation for classification based models
