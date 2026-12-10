@@ -1,0 +1,6 @@
+,empid,ename,salary,age,deptno,role
+0,101,JOHN,44000,34,10,Salesman
+1,102,BLAKE,55000,25,20,HR
+2,103,SCOTT,66789,26,10,HR
+3,104,MARTIN,99765,27,30,Developer
+4,105,HARRY,44532,22,10,Salesman
